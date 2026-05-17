@@ -1,0 +1,31 @@
+body {
+  background: linear-gradient(180deg, #f6f8ff 0%, #f8fafc 100%);
+}
+
+.app-shell {
+  max-width: 1100px;
+  margin: 28px auto;
+}
+
+.app-card {
+  border: 0;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(44, 62, 80, 0.08);
+}
+
+.app-title {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.status-badge {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.progress {
+  height: 10px;
+}
